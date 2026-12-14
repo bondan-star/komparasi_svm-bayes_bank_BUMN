@@ -1,0 +1,7 @@
+Metrik,SVM,Naïve Bayes,Selisih,Unggul
+Akurasi,0.8637,0.8564,0.0073,✅ SVM
+Precision,0.8668,0.8669,-0.0001,✅ NB
+Recall,0.8637,0.8564,0.0073,✅ SVM
+F1-Score,0.8634,0.8553,0.0081,✅ SVM
+CV Mean,0.8691,0.8594,0.0097,✅ SVM
+CV Std,0.0046,0.0043,0.0003,✅ SVM
